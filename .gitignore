@@ -1,0 +1,13 @@
+# Artefactos temporales del pipeline
+build/
+
+# Basura de macOS sobre exFAT (AppleDouble + Finder)
+._*
+.DS_Store
+
+# Logs locales
+firebase-debug.log
+*.log
+
+# Entorno virtual de Python
+.venv/

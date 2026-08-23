@@ -1,0 +1,57 @@
+# Banco curado de autos — mercado LatAm.
+#
+# `verificado: false` significa que el código o el gancho NO están confirmados contra
+# una fuente del fabricante. pick_car.py (fase 6) debe saltarse esas entradas.
+# Para el video manual de fase 1, verificar a mano la entrada elegida antes de grabar.
+#
+# Campos:
+#   color           solo se MUESTRA, nunca se narra (regla dura del style guide)
+#   codigo          solo se MUESTRA
+#   codigo_hablado  lo que lee el TTS; derivado mecánicamente del código
+#   gancho          hecho concreto sobre ESTE auto; alimenta los primeros 3 s
+#   verificado      false hasta contrastar con catálogo del fabricante
+
+- marca: Mazda
+  modelo: Mazda 3
+  anio: 2022
+  color: Soul Red Crystal Metallic
+  codigo: 46V
+  codigo_hablado: cuatro, seis, uve
+  gancho: es tricapa, y casi nadie lo iguala al primer intento
+  verificado: false   # 46V es el código más documentado del set; el gancho falta confirmar
+
+- marca: Volkswagen
+  modelo: Jetta
+  anio: 2020
+  color: Deep Black Pearl
+  codigo: LC9X
+  codigo_hablado: ele, ce, nueve, equis
+  gancho: no es negro sólido, es perlado, y ahí se va el trabajo
+  verificado: false
+
+- marca: Nissan
+  modelo: Versa
+  anio: 2021
+  color: Gun Metallic
+  codigo: KAD
+  codigo_hablado: ka, a, de
+  gancho: es el gris más común del taller y el que más se repinta dos veces
+  verificado: false
+
+- marca: Chevrolet
+  modelo: Aveo
+  anio: 2019
+  color: Summit White
+  codigo: GAZ
+  codigo_hablado: ge, a, zeta
+  gancho: el catálogo trae el código viejo de otra planta
+  verificado: false   # el gancho es el más frágil del set, confirmar antes de grabar
+
+- marca: Kia
+  modelo: Rio
+  anio: 2021
+  color: Signal Red
+  codigo: SLR
+  codigo_hablado: ese, ele, erre
+  gancho: el mismo nombre de color existe en dos códigos distintos
+  verificado: false   # código de menor confianza del set
